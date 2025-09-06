@@ -1578,9 +1578,9 @@ dependencies = [
 
 [[package]]
 name = "ocsp-stapler"
-version = "0.4.4"
+version = "0.4.7"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "fbb04419bb16f0621ecf2736ea4a0f1dc651f68bf72682097744184f3f22dddd"
+checksum = "523fca70ede07701c075a7bdd13fb772baea6d37963f26fe326bfec695f4990f"
 dependencies = [
  "anyhow",
  "arc-swap",
